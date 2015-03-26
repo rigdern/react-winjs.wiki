@@ -13,7 +13,7 @@ Events are exposed as camel cased props that begin with `on`. For example, WinJS
 
 ### Utility Functions
 
-- `reactRenderer(componentFunction)`: Enables an `itemTemplate` to be specified as a React component. Given a function that returns a React component, returns an item renderer function that can be used with WinJS controls. See the [FlipView](#FlipView) and [ListView](#ListView) examples.
+- `reactRenderer(componentFunction)`: Enables an `itemTemplate` to be specified as a React component. Given a function that returns a React component, returns an item renderer function that can be used with WinJS controls. See the [FlipView](#flipview) and [ListView](#listview) examples.
 
 ### Controls: Example Usages
 
@@ -40,7 +40,7 @@ Events are exposed as camel cased props that begin with `on`. For example, WinJS
 
 #### Command
 
-See [ToolBar](#ToolBar)
+See [ToolBar](#toolbar)
 
 #### ContentDialog
 
