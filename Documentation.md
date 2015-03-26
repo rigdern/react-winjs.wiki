@@ -21,10 +21,15 @@ Events are exposed as camel cased props that begin with `on`. For example, WinJS
 
 ```
 <ReactWinJS.AppBar>
-    <ReactWinJS.AppBarCommand icon="home" label="Home" />
-    <ReactWinJS.AppBarCommand icon="save" label="Save" />
+    <ReactWinJS.AppBarCommand key="home" icon="home" label="Home" />
+    <ReactWinJS.AppBarCommand key="save" icon="save" label="Save" />
 </ReactWinJS.AppBar>
 ```
+
+Limitations:
+  - Each `AppBarCommand` must have a `key`.
+  - `AppBarCommand.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
+  - `AppBarCommand.flyout` doesn't work.
 
 #### AutoSuggestBox
 
@@ -106,17 +111,20 @@ this.refs.flyout.show(anchorElement);
 
 ```
 <ReactWinJS.Hub>
-    <ReactWinJS.HubSection header="First section" isHeaderStatic={true}>
+    <ReactWinJS.HubSection key="sectionA" header="First section" isHeaderStatic={true}>
       <div>Hubs are useful for varied content</div>
     </ReactWinJS.HubSection>
-    <ReactWinJS.HubSection header="The second section">
+    <ReactWinJS.HubSection key="sectionB" header="The second section">
       <div>This hub is boring however, it only contains one piece of dynamic content: {ratings.length}</div>
     </ReactWinJS.HubSection>
-    <ReactWinJS.HubSection header="The tail...">
+    <ReactWinJS.HubSection key="sectionC" header="The tail...">
       <div>Because it's only purpose is to show how to create a hub</div>
     </ReactWinJS.HubSection>
 </ReactWinJS.Hub>
 ```
+
+Limitations:
+  - Each `HubSection` must have a `key`.
 
 #### ItemContainer
 
@@ -156,9 +164,12 @@ listViewLayout: new WinJS.UI.ListLayout();
 
 ```
 <ReactWinJS.Menu ref="menu">
-    <ReactWinJS.MenuCommand label="command the first" />
-    <ReactWinJS.MenuCommand label="command the second" />
+    <ReactWinJS.MenuCommand key="commandA" label="command the first" />
+    <ReactWinJS.MenuCommand key="commandB" label="command the second" />
 </ReactWinJS.Menu>
+
+Limitations:
+  - Each `MenuCommand` must have a `key`.
 
 // ...
 
@@ -171,27 +182,33 @@ this.refs.menu.winControl.show(anchorElement);
 ```
 <ReactWinJS.NavBar>
     <ReactWinJS.NavBarContainer>
-        <ReactWinJS.NavBarCommand label="Home" icon="home" tooltip="Go home!!" />
-        <ReactWinJS.NavBarCommand label="Save" icon="save" />
+        <ReactWinJS.NavBarCommand key="home" label="Home" icon="home" tooltip="Go home!!" />
+        <ReactWinJS.NavBarCommand key="save" label="Save" icon="save" />
     </ReactWinJS.NavBarContainer>
 </ReactWinJS.NavBar>
 ```
+
+Limitations:
+  - Each `NavBarCommand` must have a `key`.
 
 #### Pivot and PivotItem
 
 ```
 <ReactWinJS.Pivot>
-    <ReactWinJS.PivotItem header="First">
+    <ReactWinJS.PivotItem key="itemA" header="First">
       <div>Pivots are useful for varied content</div>
     </ReactWinJS.PivotItem>
-    <ReactWinJS.PivotItem header="Second">
+    <ReactWinJS.PivotItem key="itemB" header="Second">
       <div>This Pivot is boring however, it only contains one piece of dynamic content: {ratings.length}</div>
     </ReactWinJS.PivotItem>
-    <ReactWinJS.PivotItem header="Tail...">
+    <ReactWinJS.PivotItem key="itemC" header="Tail...">
       <div>Because it's only purpose is to show how to create a Pivot</div>
     </ReactWinJS.PivotItem>
 </ReactWinJS.Pivot>
 ```
+
+Limitations:
+  - Each `PivotItem` must have a `key`.
 
 #### Rating
 
@@ -237,10 +254,15 @@ Not yet supported
 
 ```
 <ReactWinJS.ToolBar>
-    <ReactWinJS.Command label="This is a ToolBar command" icon="add" />
-    <ReactWinJS.Command label="Another ToolBar command" icon="remove" />
+    <ReactWinJS.Command key="add" label="This is a ToolBar command" icon="add" />
+    <ReactWinJS.Command key="remove" label="Another ToolBar command" icon="remove" />
 </ReactWinJS.ToolBar>
 ```
+
+Limitations:
+  - Each `Command` must have a `key`.
+  - `Command.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
+  - `Command.flyout` doesn't work.
 
 #### Tooltip
 
