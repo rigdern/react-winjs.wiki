@@ -72,7 +72,7 @@ this.refs.dialog.winControl.show().then(function (eventObject) {
 #### DatePicker
 
 ```
-<ReactWinJS.DatePicker current={this.state.date} on-change={this.handleDateChange} />
+<ReactWinJS.DatePicker current={this.state.date} onChange={this.handleDateChange} />
 ```
 
 #### FlipView
@@ -272,5 +272,5 @@ Limitations:
 <ReactWinJS.Tooltip
   contentComponent={<div>This can have arbitrary content, like images...</div>}>
   <div>This has a tooltip, hover and see...</div>
-</win-tooltip>
+</ReactWinJS.Tooltip>
 ```
