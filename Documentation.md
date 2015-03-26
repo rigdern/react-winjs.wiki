@@ -168,14 +168,16 @@ listViewLayout: new WinJS.UI.ListLayout();
     <ReactWinJS.MenuCommand key="commandB" label="command the second" />
 </ReactWinJS.Menu>
 
-Limitations:
-  - Each `MenuCommand` must have a `key`.
-
 // ...
 
 // In an event handler:
 this.refs.menu.winControl.show(anchorElement);
 ```
+
+Limitations:
+  - Each `MenuCommand` must have a `key`.
+  - `MenuCommand.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
+  - `MenuCommand.flyout` doesn't work.
 
 #### NavBar and friends
 
