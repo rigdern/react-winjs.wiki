@@ -246,7 +246,7 @@ Not yet supported
 
 ```
 <ReactWinJS.Tooltip
-  contentComponent={This can have arbitrary content, like images...}>
+  contentComponent={<div>This can have arbitrary content, like images...</div>}>
   <div>This has a tooltip, hover and see...</div>
 </win-tooltip>
 ```
