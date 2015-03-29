@@ -28,6 +28,7 @@ Events are exposed as camel cased props that begin with `on`. For example, WinJS
 
 Limitations:
   - Each `AppBarCommand` must have a `key`.
+  - The `AppBarCommand`'s `ref` prop does not work.
   - `AppBarCommand.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
   - `AppBarCommand.flyout` doesn't work.
 
@@ -125,6 +126,7 @@ this.refs.flyout.show(anchorElement);
 
 Limitations:
   - Each `HubSection` must have a `key`.
+  - The `HubSection`'s `ref` prop does not work.
 
 #### ItemContainer
 
@@ -176,6 +178,7 @@ this.refs.menu.winControl.show(anchorElement);
 
 Limitations:
   - Each `MenuCommand` must have a `key`.
+  - The `MenuCommand`'s `ref` prop does not work.
   - `MenuCommand.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
   - `MenuCommand.flyout` doesn't work.
 
@@ -192,6 +195,7 @@ Limitations:
 
 Limitations:
   - Each `NavBarCommand` must have a `key`.
+  - The `NavBarCommand`'s `ref` prop does not work.
 
 #### Pivot and PivotItem
 
@@ -211,6 +215,7 @@ Limitations:
 
 Limitations:
   - Each `PivotItem` must have a `key`.
+  - The `PivotItem`'s `ref` prop does not work.
 
 #### Rating
 
@@ -263,6 +268,7 @@ Not yet supported
 
 Limitations:
   - Each `Command` must have a `key`.
+  - The `Command`'s `ref` prop does not work.
   - `Command.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
   - `Command.flyout` doesn't work.
 
